@@ -2,21 +2,22 @@
 
 | Symbols | Meanings                                             |
 | ------- | ---------------------------------------------------- |
-| 💐      | crucial                                              |
-| ☠       | high priority                                        |
+| ☠       | crucial                                              |                                    |
 | 🎫      | requires driver’s license (cross out your ID #!)     |
 | 📞      | must pick up a (gasp!) phone                         |
 | 💰      | site charges money for access or removal (whaaaat?)  |
 
-This list, also known as BADBOOL, was started in September 2017 and was most recently updated on October 31, 2026 to remove Nuwber (which appears to no longer exist). 
+This list, also known as BADBOOL, was started in September 2017 and was most recently updated on December 5, 2026 to add Radaris back in, and to remove PeopleByName since the people directory has been retired, and there doesn’t seem to be a way to opt out of phone number search. We also removed FastPeopleSearch, FamilyTreeNow, USPhoneBook, Cyber Background Checks, and TruePeopleSearch.com, since it’s not removing addresses from states without state privacy laws. We also streamlined the emoji. And I added a policy on AI-generated requests.
 
 BADBOOL is and will always be free, but you are welcome to [buy me a coffee](https://ko-fi.com/kofisupporter11745)! 💕☕️ If you’d like to learn more about me and my other work, feel free to check out my website, [Yael Writes](https://yaelwrites.com/).
 
-How to use this page: We recommend opting out of high-priority sites first. If you only have the time and patience for 14, start with sites marked 💐. If you can do 20 (total), go to sites marked ☠ as well. Once you’ve completed all of those, you can start to work your way through the rest of the list. We’ve reordered this list by priority for your convenience. 
+How to use this page: We recommend opting out of high-priority sites first. If you only have the time and patience for 13, start with sites marked ☠. Once you’ve completed all of those, you can start to work your way through the rest of the list. We’ve reordered this list by priority for your convenience. 
 
 Note that this list is primarily U.S.-based since it is a volunteer project based in the U.S. While it is intended for people in all U.S. states, California residents can use the [Delete Request and Opt-Out (DROP) portal](http://consumer.drop.privacy.ca.gov) to demand deletion of personal data from 500+ registered data brokers with a single request form, for free.
 
-Please send corrections or updates to <yael@yaelwrites.com> using the subject line “BADBOOL,” or file a pull request. (You can find other ways to reach me [on the contact page on my website](https://yaelwrites.com/contact).) Screenshots in emails are incredibly helpful. With very few exceptions, I only add opt-out information if users can verify that the data broker has their information before sharing additional data. To make the site accessible to the largest number of people, I include listings where removal is not limited to people in jurisdictions with privacy laws, to specific professions, or to people who are able to provide police reports, court orders, or letters from credit reporting agencies, to prove they are at risk.
+Please send human-written corrections or updates to <yael@yaelwrites.com> using the subject line “BADBOOL,” or file a pull request. (You can find other ways to reach me [on the contact page on my website](https://yaelwrites.com/contact).) Screenshots in emails are incredibly helpful. With very few exceptions, I only add opt-out information if users can verify that the data broker has their information before sharing additional data. To make the site accessible to the largest number of people, I include listings where removal is not limited to people in jurisdictions with privacy laws, to specific professions, or to people who are able to provide police reports, court orders, or letters from credit reporting agencies, to prove they are at risk.
+
+Recently I’ve been receiving many AI-generated emails, most of which offer dead links or information that is largely incorrect. If you’d [like to send me AI-generated work](https://blog.yaelwrites.com/so-you-want-to-send-me-ai-generated-work/), please vet the information and write it in your own words. I’ve also been inundated with vibe-coded apps that I simply don’t have time to test or give feedback to and will probably not link to (with an exception for [this opt-out tracker](https://dontcarryanumbrella.github.io/optout-tracker/), which is quite lovely.) If you want to build your own app based on BADBOOL, I would recommend running extensive security testing (especially if it uses agents) and also efficacy checks over a long time period as well as extensive user experience testing. (And no, you can’t break the non-commercial, share-alike license for your proprietary for-profit app.)
 
 _Disclaimers: Some of these opt-outs take a long time to go through. Sometimes, information is pulled from other sources and you’ll need to opt out multiple times for the same site. Data brokers come and go (and are bought out by others), and they also often change their opt-out pages. I update this regularly, but it’s not always current. There are sites I either don’t know about or do not include because there is no free way to see if they have data before requesting removal, or to provide the specific URLs needed for removal. Finally, even opting out of these sites doesn’t mean that your address is secure. In many states, real estate data and voter registration information is public (or easy to obtain). And, of course, location data can be found by physical means (e.g., following you home) and through other people who know it (i.e., social engineering). That said, removing your home address from data broker sites can significantly lower your attack surface and make it harder for people to find it. 💕_
 
@@ -30,37 +31,6 @@ Google allows you to remove non-consensual or intimate personal images, involunt
 Google has a free service called [Results About You](https://support.google.com/websearch/answer/12719076), that allows you to search for your data and ask for it to be deindexed.
 
 ## People Search Sites
-
-### 💐 BeenVerified
-Find your information and opt out of [people search](https://www.beenverified.com/app/optout/search) and [property search](https://www.beenverified.com/app/optout/address-search). BeenVerified also owns PeopleLooker and PeopleSmart. Be aware that BeenVerified only allows one opt-out per email address, so you may need to reach out via email for additional opt-outs. You will need to confirm your opt-out request by clicking on a link sent to you via email.
-
-### 💐 CheckPeople
-First, request a copy of your data by filling out your name and email address under “Right to Know” at CheckPeople's [privacy rights page](https://checkpeople.com/privacy-rights). If CheckPeople has your information, [opt out](https://checkpeople.com/opt-out). You will be required to share your birthdate and full legal name. 
-
-### 💐Clustal
-Go to [Clustal.org](http://Clustal.org) and look for your information in the top search bar. Click on “view full record” to grab the URL. (This is important, as the original URL will not work.) Then, go to the [Privacy Control page](https://www.clustal.org/privacy-control), enter the URL, and click “remove my info.” Then enter your email address and click “remove my info” again. (Note that if you have more than one listing, you’ll need a different email address for each one.) Lastly, go to your inbox and click on the opt-out link in the email sent to you.
-
-### 💐 Intelius
-[Find your information](https://www.intelius.com/). Opt out by emailing <support@mailer.intelius.com>, calling 1-888-245-1655, or [filling out a form](https://suppression.peopleconnect.us/login).  If you’re told that Intelius can't find your account, you may need to confirm your mailing address, phone number, old email addresses, or other information via email. (As always, make sure Intelius already has the information before providing it.) Intelius owns Addresses.com, Addresssearch.com, Anywho, Classmates, DateCheck, Instant Checkmate, InstantPeopleFinder, iSearch, LookUpAnyone, Peopleconnect.us, PeopleFinder, PeopleLookup, Phonesbook, Publicrecords, Spock, Truthfinder, US Search, and Zabasearch.
-
-### 💐 Men Stopping Violence
-
-First, [search for your name](https://www.menstoppingviolence.org/people/). Then enter the URL in [the opt-out page](https://www.menstoppingviolence.org/opt-out/). Click “remove my info,” and add your email address. Click on the confirmation link emailed to you.  
-
-### 💐 📞 MyLife
-[Find your information](https://www.mylife.com), and then [opt out](https://www.mylife.com/privacyrequest). Another option is to email your removal request to <privacy@mylife.com> with your name and a link to your profile. MyLife will try to get you to create an account with a copy of your driver’s license to submit a profile removal request, and we’ve received reports that emailing the <info@mylife.com> or <removalrequests@mylife.com> email addresses will require a phone call to (888) 704-1900. Previously, calling that number and pressing 2 allowed you to be removed from MyLife (and Wink.com) after providing your name, age, date of birth, email address, current mailing address, and a previous mailing address, but this no longer appears to be the case. (It also appears that you can sign up for a free membership to remove your reputation profile, though not your personal information such as your home address.)
-
-### 💐 SmartBackgroundChecks
-Find [your information](https://www.smartbackgroundchecks.com/). Then, [opt out](https://www.smartbackgroundchecks.com/optout). This will likely also remove your information from PeopleFinders. 
-
-### 💐 💰 Spokeo
-Find [your information](https://www.spokeo.com/search) and remove your information by entering the URL of the profile you want removed and your email address on the [opt-out page](https://www.spokeo.com/optout). Make sure to scroll down to the grammatically incorrect “opt out your information” section. You will need to confirm your opt-out request by clicking on a link sent to you via email. Unfortunately, we’ve received reports that Spokeo retains removed information for paid accounts, even if it doesn’t show up in free searches. It may be worth paying for a $1 trial to see if the data is still showing up even after you have opted out.
-
-### 💐 That’s Them
-Find [your information](https://thatsthem.com/). If it shows up, try to [opt out](https://thatsthem.com/optout). Do not click on the Spokeo identity theft protection link, as it is a paid product.
-
-### 💐 📞 💰 White Pages
-Find [your information](https://www.whitepages.com/), and then [opt out](https://www.whitepages.com/suppression_requests). You will need to provide a phone number and enter an opt-out code when you receive the phone call. Opt-out information [is available](https://support.whitepages.com/hc/en-us/articles/115010106908-How-do-I-edit-or-remove-a-personal-listing). You can also [send a request form](https://support.whitepages.com/hc/en-us/requests/new). (I am including multiple options because these sites have a tendency to disappear.) Sometimes, information is removed from White Pages but not White Pages Premium, so make sure to double-check for your listing. Unfortunately, it may not be possible to opt out of White Pages Premium pages without an account. White Pages also owns [411.com](https://www.411.com/), so check for your information there. The opt-out is the same. You may need to verify your opt-out by receiving an automated voice call and entering a four-digit code into your phone.
 
 ### ☠ Acxiom
 
@@ -79,14 +49,39 @@ If you don’t have an email address, call (877) 774-2094 and follow the prompts
 ### ☠ Ancestry.com
 While you can’t see all of your data without a paid account, Ancestry will delete information if you email links that would redirect you to the proper site if you had an account. [Sign up for a free account](https://www.ancestry.com/account/) (not a free trial!), and then search for your information on the sidebar. Click on everything that includes a state you have ever lived at, even if it’s not your current state. Cut and paste the URLs, even if they all direct to a sales page, and email them to [privacy@ancestry.com](mailto:privacy@ancestry.com). Alternatively, you can submit individual URLs via [this content removal form](https://support.ancestry.com/s/reportissue?language=en_US).
 
-### ☠ FamilyTreeNow
-Search for yourself and [remove your information](https://www.familytreenow.com/optout).
+### ☠ BeenVerified
+Find your information and opt out of [people search](https://www.beenverified.com/app/optout/search) and [property search](https://www.beenverified.com/app/optout/address-search). BeenVerified also owns PeopleLooker and PeopleSmart. Be aware that BeenVerified only allows one opt-out per email address, so you may need to reach out via email for additional opt-outs. You will need to confirm your opt-out request by clicking on a link sent to you via email.
 
-### ☠ FastPeopleSearch.com
-[Look for](https://www.fastpeoplesearch.com/) and [remove your information](https://www.fastpeoplesearch.com/optout). You may need to solve a captcha.
+### ☠ CheckPeople
+First, request a copy of your data by filling out your name and email address under “Right to Know” at CheckPeople's [privacy rights page](https://checkpeople.com/privacy-rights). If CheckPeople has your information, [opt out](https://checkpeople.com/opt-out). You will be required to share your birthdate and full legal name. 
 
-### ☠ USPhoneBook
-Look for your number and [opt out](https://www.usphonebook.com/opt-out/). If the opt-out link just hangs, email [support+optout@usphonebook.com](support+optout@usphonebook.com) for help.
+### ☠ Clustal
+Go to [Clustal.org](http://Clustal.org) and look for your information in the top search bar. Click on “view full record” to grab the URL. (This is important, as the original URL will not work.) Then, go to the [Privacy Control page](https://www.clustal.org/privacy-control), enter the URL, and click “remove my info.” Then enter your email address and click “remove my info” again. (Note that if you have more than one listing, you’ll need a different email address for each one.) Lastly, go to your inbox and click on the opt-out link in the email sent to you.
+
+### ☠ Intelius
+[Find your information](https://www.intelius.com/). Opt out by emailing <support@mailer.intelius.com>, calling 1-888-245-1655, or [filling out a form](https://suppression.peopleconnect.us/login).  If you’re told that Intelius can't find your account, you may need to confirm your mailing address, phone number, old email addresses, or other information via email. (As always, make sure Intelius already has the information before providing it.) Intelius owns Addresses.com, Addresssearch.com, Anywho, Classmates, DateCheck, Instant Checkmate, InstantPeopleFinder, iSearch, LookUpAnyone, Peopleconnect.us, PeopleFinder, PeopleLookup, Phonesbook, Publicrecords, Spock, Truthfinder, US Search, and Zabasearch.
+
+### ☠ Men Stopping Violence
+First, [search for your name](https://www.menstoppingviolence.org/people/). Then enter the URL in [the opt-out page](https://www.menstoppingviolence.org/opt-out/). Click “remove my info,” and add your email address. Click on the confirmation link emailed to you.  
+
+### ☠ 📞 MyLife
+[Find your information](https://www.mylife.com), and then [opt out](https://www.mylife.com/privacyrequest). Another option is to email your removal request to <privacy@mylife.com> with your name and a link to your profile. MyLife will try to get you to create an account with a copy of your driver’s license to submit a profile removal request, and we’ve received reports that emailing the <info@mylife.com> or <removalrequests@mylife.com> email addresses will require a phone call to (888) 704-1900. Previously, calling that number and pressing 2 allowed you to be removed from MyLife (and Wink.com) after providing your name, age, date of birth, email address, current mailing address, and a previous mailing address, but this no longer appears to be the case. (It also appears that you can sign up for a free membership to remove your reputation profile, though not your personal information such as your home address.)
+
+### ☠ Radaris
+[Find your information](https://radaris.com/). You can ignore sponsored links that take you to other sites. It is possible you do not have a Radaris listing even if you find sponsored links. Once you find your information, Once you find your information you can remove it in one of two ways. If your information has a "View Profile" button, copy the URL. Use the URL to complete [a series of forms](https://radaris.com/control-privacy), hitting “next” and waiting for new pages to load. If your information does not have a "View Profile" button, copy the text of your information or take a screenshot of it. Write an email to customer-service@radaris.com. Include your information and ask them to take it down. They will send you an automatic reply telling you to use the online form. Respond to their automatic reply to tell them the form does not accept your information. You may need to reply to them several times before they confirm removal.
+
+
+### ☠ SmartBackgroundChecks
+Find [your information](https://www.smartbackgroundchecks.com/). Then, [opt out](https://www.smartbackgroundchecks.com/optout). This will likely also remove your information from PeopleFinders. 
+
+### ☠ 💰 Spokeo
+Find [your information](https://www.spokeo.com/search) and remove your information by entering the URL of the profile you want removed and your email address on the [opt-out page](https://www.spokeo.com/optout). Make sure to scroll down to the grammatically incorrect “opt out your information” section. You will need to confirm your opt-out request by clicking on a link sent to you via email. Unfortunately, we’ve received reports that Spokeo retains removed information for paid accounts, even if it doesn’t show up in free searches. It may be worth paying for a $1 trial to see if the data is still showing up even after you have opted out.
+
+### ☠ That’s Them
+Find [your information](https://thatsthem.com/). If it shows up, try to [opt out](https://thatsthem.com/optout). Do not click on the Spokeo identity theft protection link, as it is a paid product.
+
+### ☠ 📞 💰 White Pages
+Find [your information](https://www.whitepages.com/), and then [opt out](https://www.whitepages.com/suppression_requests). You will need to provide a phone number and enter an opt-out code when you receive the phone call. Opt-out information [is available](https://support.whitepages.com/hc/en-us/articles/115010106908-How-do-I-edit-or-remove-a-personal-listing). You can also [send a request form](https://support.whitepages.com/hc/en-us/requests/new). (I am including multiple options because these sites have a tendency to disappear.) Sometimes, information is removed from White Pages but not White Pages Premium, so make sure to double-check for your listing. Unfortunately, it may not be possible to opt out of White Pages Premium pages without an account. White Pages also owns [411.com](https://www.411.com/), so check for your information there. The opt-out is the same. You may need to verify your opt-out by receiving an automated voice call and entering a four-digit code into your phone.
 
 ### Archives
 To find your information, you must [sign up for a free trial](https://www.archives.com/search/ancestor/checkout) (and then cancel). Then, [opt out](https://www.archives.com/Optout) if you found your data.
@@ -114,9 +109,6 @@ Look for [your information](https://www.everyjoe.com/) and insert the copied lin
 
 ### National Public Data
 [Search for your data](https://nationalpublicdata.com/search), copy the unique URL, and paste it in the [opt-out form](https://nationalpublicdata.com/optout.html). You’ll then need to share your email address and verify the opt-out request via email.
-
-### PeopleByName
-[Look up your name](https://www.peoplebyname.com/people). Or, you can fill in your name in the URL like this: https://www.peoplebyname.com/people/[Last_Name]/[First_Name]. Opt out [for each record](https://www.peoplebyname.com/remove.php).
 
 ### PeopleSearchNow
 Find your information and [opt out](https://www.peoplesearchnow.com/opt-out).
@@ -147,9 +139,6 @@ Find [your information](https://socialcatfish.com). Record the URL of each page 
 
 ### 💰 SpyFly
 Look for [your data](https://www.spyfly.com). Then, [opt out](https://www.spyfly.com/help-center/privacy-requests). You can also try emailing <support@spyfly.com>. You’ll need to provide your name, age, address, and email address. Make sure SpyFly has information you'd like removed before volunteering these things.
-
-### TruePeopleSearch.com
-Follow the [removal instructions](https://www.truepeoplesearch.com/removal). You will need to enter your  name, city and state, and email address, and then you’ll need to solve several captchas to see if you are listed, after which you can remove your information.
 
 ### TruePeopleSearch.net
 First, look for your [information](https://truepeoplesearch.net). Make sure to close any additional pages the site opens, and do not click on any of the “top rated background search services” links. If your information shows up, opt out by entering the URL and other information [into this form](https://docs.google.com/forms/d/e/1FAIpQLSeCPggzv4iXE20iUjcr6vdVWxBOblCyGwDLcO-jZA5j2YF5fQ/viewform). 
