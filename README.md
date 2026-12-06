@@ -217,6 +217,8 @@ There are services for media mail as well. For a fee, [PaperKarma](https://www.p
 
 EPIC released a new report, [_Good Luck Opting Out: Manipulative Design Patterns in Opt-Out Processes_](https://epic.org/wp-content/uploads/2026/05/Good-Luck-Opting-Out-Manipulative-Design-Patterns-in-Opt-Out-Processes.pdf) by Justin Sherman and Caroline Kraczon, about the manipulative design patterns in opt-out processes (which you are likely intimately familiar with). 
 
+Retract, a removal service (disclosure: I run it), publishes a free dataset of how [826 data brokers and people-search sites handle opt-outs](https://retract.id/research/data-broker-opt-outs-2026): online form vs email only, whether an ID is asked for, which sites are fronts for another broker, and which state registries each broker is in. It can be downloaded as a [CSV](https://retract.id/research/data-broker-opt-outs-2026.csv) under CC BY 4.0.
+
 I wrote a blog post about [what my privacy and security stack actually looks like](https://blog.yaelwrites.com/what-my-privacy-and-security-stack-actually-looks-like/). This isn’t a guide, as your situation is different from mine, but it might be useful to see what someone else’s set-up looks like in practice.
 
 I am still in the process of adding additional privacy and security resources; stay tuned.
