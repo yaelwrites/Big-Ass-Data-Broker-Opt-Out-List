@@ -24,7 +24,7 @@ _Disclaimers: Some of these opt-outs take a long time to go through. Sometimes, 
 CC BY-NC-SA: This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator. If you remix, adapt, or build upon the material, you must license the modified material under identical terms.
 
 ## Search Engines
-If you've been doxed, you can remove your contact info [from Google Search](https://support.google.com/websearch/troubleshooter/3111061) and [from Bing](https://www.microsoft.com/en-ca/concern/bing).
+If you've been doxed, you can remove your contact info [from Google Search](https://support.google.com/websearch/troubleshooter/3111061) and [from Bing](https://www.microsoft.com/en-ca/concern/bing). Bing has three separate routes (the Report a Concern form, a separate form for EU residents under the right to be forgotten, and removal at the source page); this [walkthrough of each Bing route](https://www.priviy.com/en/blog/how-to-remove-personal-information-from-bing) explains which one fits which case and what a removal does not change.
 
 Google allows you to remove non-consensual or intimate personal images, involuntary fake pornography, irrelevant pornography from Google search results for your name, content about you on sites with exploitative removal practices, and several other categories of information.
 
